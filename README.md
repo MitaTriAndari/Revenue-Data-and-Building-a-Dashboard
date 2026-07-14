@@ -1,2 +1,2 @@
 # Revenue-Data-and-Building-a-Dashboard
-Penyerahan dan Evaluasi Tugas Akhir
+Tugas yang Dinilai Sejawat Opsi 2: Penilaian Rekan Sejawat - Penyerahan dan Evaluasi Tugas Akhir
